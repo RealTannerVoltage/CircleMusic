@@ -8,9 +8,6 @@
     <a href="README.md">
       <img src="https://img.shields.io/badge/🇺🇸%20English-6366f1?style=for-the-badge&labelColor=1e1e2e" />
     </a>
-    <a href="README_JA.md">
-      <img src="https://img.shields.io/badge/🇯🇵%20日本語-6366f1?style=for-the-badge&labelColor=1e1e2e" />
-    </a>
   </p>
 
   <p align="center">
@@ -57,19 +54,6 @@
 </div>
 
 <hr />
-
-> [!CAUTION]
-> **IMPERSONATION WARNING — ARCHIVETUNE IS NOT ON GOOGLE PLAY**
->
-> **CircleMusic has no official Google Play Store listing.** The CircleMusic maintainers have **not published, authorized, or endorsed any application on Google Play** under the CircleMusic name.
->
-> Google Play listings that use the **CircleMusic name, logo, app icon, screenshots, or other official branding** are **unofficial third-party listings**, even if they look identical to this project. They are **not verified or supported by the CircleMusic maintainers** and should **not be mistaken for official releases**. Their contents and safety cannot be guaranteed.
->
-> **Get the official CircleMusic only from trusted sources:** [GitHub Releases](https://github.com/RealTannerVoltage/CircleMusic/releases/latest), [Obtainium (via the official GitHub repository)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/RealTannerVoltage/CircleMusic/), or Early-access builds are provided through the [official CircleMusic Discord](https://discord.gg/circlemusic).
->
-> If you encounter a Google Play listing impersonating CircleMusic, **report it to Google Play** and [notify the maintainers](https://github.com/RealTannerVoltage/CircleMusic/issues/new/choose).
-
----
 
 > [!WARNING]
 **Forks are not supported in any way.**  
@@ -264,9 +248,6 @@ CircleMusic supports `.arch` provider packages installed from a file, a direct U
 </table>
 </div>
 
-> [!WARNING]
-> **Official downloads only:** The distribution channels listed above are the trusted sources for CircleMusic. **No Google Play listing is an official CircleMusic release.** Third-party uploads, including those reusing the CircleMusic name or icon, are not verified, maintained, or supported by this project. Install applications from other sources at your own risk.
-
 ## ❓ Need Help or Have Questions?
 Join Our Telegram Channels or Discord Servers for Support and Discussion.
 
@@ -328,8 +309,6 @@ Copyright © Tanner Voltage
 Copyright © Rukamori (original developer) and the CircleMusic contributors for their respective original contributions.
 
 The **CircleMusic™** name, logo, application icon, and official branding are not licensed under the GPLv3. Unofficial forks must not present themselves as official CircleMusic releases or imply endorsement by the CircleMusic maintainers.
-
-**Google Play impersonation:** The maintainers have not authorized anyone to publish an app on Google Play as an official CircleMusic release or to reuse CircleMusic branding in a way that falsely implies an official relationship. The right to fork or redistribute GPLv3-licensed code does **not** make an independently published app an official CircleMusic distribution.
 
 See the [`LICENSE`](LICENSE) file for the complete GPLv3 terms.
 
