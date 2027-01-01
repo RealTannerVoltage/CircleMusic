@@ -522,7 +522,7 @@ std::vector<Candidate> decode(const jint *v, jsize length) {
 }
 }
 
-#define JNI_USB(name) Java_moe_rukamori_archivetune_playback_bitperfect_usb_UsbDirectNative_##name
+#define JNI_USB(name) Java_dev_voltagestudios_tanner_musical_playback_bitperfect_usb_UsbDirectNative_##name
 
 extern "C" {
 JNIEXPORT jlong JNICALL JNI_USB(open)(JNIEnv *env, jobject, jint fd, jintArray candidates) {
