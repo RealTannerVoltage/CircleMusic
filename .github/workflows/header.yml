@@ -20,8 +20,9 @@ jobs:
         run: |
           YEAR=$(date +%Y)
           cat > banner.txt <<EOF
-          ArchiveTune ($YEAR)
-          © Rukamori — github.com/rukamori
+          CircleMusic ($YEAR)
+          © Tanner Voltage
+          © Rukamori (original developer) — github.com/rukamori
           GPL-3.0 License | Contributors: see git history
           Do not remove or alter this notice. - Per GPL-3.0 Section 4 & Section 5
           EOF
@@ -55,7 +56,7 @@ jobs:
           python3 <<'PY'
           from pathlib import Path
 
-          archive_marker = "ArchiveTune ("
+          archive_marker = "CircleMusic ("
           license_marker = "GPL-3.0 License | Contributors: see git history"
           total_removed = 0
 
@@ -114,7 +115,7 @@ jobs:
                   print(f"{path}: {count}")
               sys.exit(1)
 
-          print("Every Kotlin file has at most one ArchiveTune header.")
+          print("Every Kotlin file has at most one CircleMusic header.")
           PY
 
       - uses: stefanzweifel/git-auto-commit-action@v7

@@ -1,6 +1,7 @@
 /*
  * ArchiveTune (2026)
- * © Rukamori — github.com/rukamori
+ * © Tanner Voltage
+ * © Rukamori (original developer) — github.com/rukamori
  * GPL-3.0 License | Contributors: see git history
  * Do not remove or alter this notice. - Per GPL-3.0 Section 4 & Section 5
  *
@@ -522,7 +523,7 @@ std::vector<Candidate> decode(const jint *v, jsize length) {
 }
 }
 
-#define JNI_USB(name) Java_moe_rukamori_archivetune_playback_bitperfect_usb_UsbDirectNative_##name
+#define JNI_USB(name) Java_dev_voltagestudios_tanner_musical_playback_bitperfect_usb_UsbDirectNative_##name
 
 extern "C" {
 JNIEXPORT jlong JNICALL JNI_USB(open)(JNIEnv *env, jobject, jint fd, jintArray candidates) {

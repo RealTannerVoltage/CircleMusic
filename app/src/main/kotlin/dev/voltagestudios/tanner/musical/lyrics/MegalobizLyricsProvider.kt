@@ -1,0 +1,37 @@
+/*
+ * CircleMusic (2026)
+ * © Tanner Voltage
+ * © Rukamori (original developer) — github.com/rukamori
+ * GPL-3.0 License | Contributors: see git history
+ * Do not remove or alter this notice. - Per GPL-3.0 Section 4 & Section 5
+ */
+
+package dev.voltagestudios.tanner.musical.lyrics
+
+import android.content.Context
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import dev.voltagestudios.tanner.musical.constants.EnableMegalobizLyricsKey
+import dev.voltagestudios.tanner.musical.megalobiz.MegalobizLyrics
+import dev.voltagestudios.tanner.musical.utils.dataStore
+import dev.voltagestudios.tanner.musical.utils.get
+
+object MegalobizLyricsProvider : LyricsProvider {
+    override val name: String = "Megalobiz"
+
+    override fun isEnabled(context: Context): Boolean = context.dataStore[EnableMegalobizLyricsKey] ?: true
+
+    override suspend fun getLyrics(
+        id: String,
+        title: String,
+        artist: String,
+        album: String?,
+        duration: Int,
+    ): Result<String> =
+        withContext(Dispatchers.IO) {
+            MegalobizLyrics.getLyrics(title = title, artist = artist).mapCatching { lyrics ->
+                if (!LyricsUtils.isLineSyncedLrc(lyrics)) throw NoSuchElementException("Lyrics not found on Megalobiz")
+                lyrics
+            }
+        }
+}

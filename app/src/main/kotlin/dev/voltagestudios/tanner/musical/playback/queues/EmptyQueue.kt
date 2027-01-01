@@ -1,0 +1,22 @@
+/*
+ * CircleMusic (2026)
+ * © Tanner Voltage
+ * © Rukamori (original developer) — github.com/rukamori
+ * GPL-3.0 License | Contributors: see git history
+ * Do not remove or alter this notice. - Per GPL-3.0 Section 4 & Section 5
+ */
+
+package dev.voltagestudios.tanner.musical.playback.queues
+
+import androidx.media3.common.MediaItem
+import dev.voltagestudios.tanner.musical.models.MediaMetadata
+
+object EmptyQueue : Queue {
+    override val preloadItem: MediaMetadata? = null
+
+    override suspend fun getInitialStatus() = Queue.Status(null, emptyList(), -1)
+
+    override fun hasNextPage() = false
+
+    override suspend fun nextPage() = emptyList<MediaItem>()
+}
