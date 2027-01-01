@@ -324,7 +324,8 @@ CircleMusic is licensed under the **GNU General Public License v3.0 (GPLv3)**.
 
 You may copy, modify, and redistribute the source code, including commercially, provided that you comply with the GPLv3. This includes preserving applicable copyright and license notices, clearly identifying modified versions, and providing the corresponding source code when required.
 
-Copyright © Rukamori and the CircleMusic contributors for their respective original contributions.
+Copyright © Tanner Voltage
+Copyright © Rukamori (original developer) and the CircleMusic contributors for their respective original contributions.
 
 The **CircleMusic™** name, logo, application icon, and official branding are not licensed under the GPLv3. Unofficial forks must not present themselves as official CircleMusic releases or imply endorsement by the CircleMusic maintainers.
 
